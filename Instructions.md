@@ -80,5 +80,21 @@ I recommend keeping everything as defaults for now.  As you become more experien
 <br><br>
 
 ***
+**Example 6** - after replacing JSON in HE with your updated JSON from your clipboard, saving and REFRESHING.
+***
+Note: As smartly has optimized the tile height for 'half-height' tiles, you'll now have more real estate to work with.  Additionally, make notes of titles that can be shortened and icons you'd like to replace.  
+
+<a href="https://hubitat.ezeek.us/smartly-wiki/06_after-pretitle.png"><img src="https://hubitat.ezeek.us/smartly-wiki/06_after-pretitle.png" width=auto></a>
+
+<br><br>
+
+***
+**Example 7** - after replacing JSON in HE with your updated JSON from your clipboard, saving and REFRESHING.
+***
+<a href="https://hubitat.ezeek.us/smartly-wiki/07_after-posttitle.png"><img src="https://hubitat.ezeek.us/smartly-wiki/07_after-posttitle.png" width=auto></a>
+
+<br><br>
+
+***
 ### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Settings" >Settings</a>
 ***
