@@ -1,6 +1,9 @@
 I'm a huge fan of Hubitat and the concept of local automation, but as a web developer (with a graphic design background) I couldn't sleep at night with how the stock HE dashboard looks.  I built a decent looking dash for my purposes, which isn't too difficult because HE give us the ability to use our own CSS.  
 
 Initially I shared my JSON with some cobbled together instructions, but with the help of a team of testers and fellow developers over the past two months, I built it into an extensible skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
+
+_These skins use image and font assets that are hosted on a CloudFlare mirrored server.  A docker-based locally hosted option with JSinject intelligent switching between local and cloud assets is in development (_see_ **Future**)
+
 ***
 ### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Instructions" >Instructions</a>
 ***
