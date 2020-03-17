@@ -2,7 +2,7 @@ I'm a huge fan of Hubitat and the concept of local automation, but as a web deve
 
 Initially I shared my JSON with some cobbled together instructions, but with the help of a team of testers and fellow developers over the past two months, I built it into an extensible skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
 
-_These skins use image and font assets that are hosted on a CloudFlare mirrored server.  A docker-based locally hosted option with JSinject intelligent switching between local and cloud assets is in development (_see_ **Future**)
+_These skins use image and font assets that are hosted on a CloudFlare mirrored server.  A docker-based locally hosted option with JSinject intelligent switching between local and cloud assets is in development_ (_see_ **<a href="#future">Future</a>**)
 
 ***
 ### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Instructions" >Instructions</a>
