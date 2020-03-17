@@ -1,4 +1,4 @@
-**
+***
 ### Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>
 ***
 _Before using this utility, BACKUP your existing JSON for each Dashboard you plan to work with._
