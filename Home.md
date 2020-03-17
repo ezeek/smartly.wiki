@@ -1,6 +1,6 @@
-I'm a huge fan of Hubitat and the concept of local automation, but as a web developer (with a graphic design background) I couldn't sleep at night with how the stock HE dashboard looks.  I built a decent looking dash for my purposes, which isn't too difficult because HE give us the ability to use our own CSS.  
+### smartly!
 
-Initially I shared my JSON with some cobbled together instructions, but with the help of a team of testers and fellow developers over the past two months, I built it into an extensible skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
+I'm a huge fan of Hubitat and the concept of local automation, but as a web developer (with a graphic design background) I felt Hubitat developers were in need of an assist with looks of the Dashboard.  It was also difficult to see users come and go with the single gripe that the HE Dashboard wasn't modern, especially when compared to SmartThings, Actiontiles, etc.  With this in mind, and with the help of an excellent team of testers and new friends over the past two months, it's been expanded into a user-friendly skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
 
 _These skins use image and font assets that are hosted on a CloudFlare mirrored server.  A docker-based locally hosted option with JSinject intelligent switching between local and cloud assets is in development_ (_see_ **<a href="#roadmap">Roadmap</a>**)
 
