@@ -13,16 +13,18 @@ _Before using this utility, BACKUP your existing JSON for each Dashboard you pla
 
 
 ### Click 'Update' ###
-You'll be presented with a preview grid of dashboard, and a settings 'gear' for additional dashboard-wide settings. (_see_ **Example x**)
+You'll be presented with a preview grid of dashboard, and a settings 'gear' for additional dashboard-wide settings. (_see_ **Example 3**)
 
 * By clicking on a tile in the preview grid, you will be given options to change/replace titles, icons and to add labels (if applicable). (_see_ **Example 4**)
-* The 'settings' gear to the top-right of the preview grid opens the 'Settings' page.
+* The 'settings' gear to the top-right of the preview grid opens the 'Settings' page. (_see_ **Example 5**)
 * If changes are made, be sure to click 'Save' and ' *Update* ' your JSON again.
 
 ### Click 'Copy to Clipboard' ###
 * Back in your HE Dashboard, in the *Settings* > *Advanced* > *Layout* tab, DELETE all the previous JSON code and paste the updated JSON.
 * Click ' *Save Layout JSON* '.
 * REFRESH your Dashboard, or if the HE app, back out of the dashboard and re-open it.
+
+### Did you remember to refresh your dashboard after saving your updated JSON?
 
 ***
 
