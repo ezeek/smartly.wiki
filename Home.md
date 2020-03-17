@@ -1,4 +1,4 @@
-### smartly!
+## introducing smartly!
 
 I'm a huge fan of Hubitat and the concept of local automation, so it was tough seeing soo many users come and go with the gripe that the HE Dashboard wasn't modern, especially when compared to SmartThings, ActionTiles, etc.  Sure, HE developers allow Custom CSS so you can do anything you'd like with it, but along with a few basic shortcomings there was no consistent design and no consistent way to 'skin' the dashboard.  
 
