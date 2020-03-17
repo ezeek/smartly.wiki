@@ -1,4 +1,4 @@
-I'm a huge fan of Hubitat and the concept of local automation, but as a web developer (with a graphic designer background) I couldn't sleep at night at the mere thought of the stock HE dashboard.  I built a decent looking dash for my purposes, as HE give us the ability to drop our own CSS in there.  
+I'm a huge fan of Hubitat and the concept of local automation, but as a web developer (with a graphic design background) I couldn't sleep at night at the mere thought of the stock HE dashboard.  I built a decent looking dash for my purposes, as HE give us the ability to drop our own CSS in there.  
 
 Initially I shared my JSON with some cobbled instructions, but with the help of a team of testers and fellow developers over the past two months, I built it into an extensible skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
 ***
