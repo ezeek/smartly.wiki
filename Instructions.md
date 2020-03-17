@@ -41,31 +41,42 @@ I recommend keeping everything as defaults for now.  As you become more experien
 <br><br>
 
 ***
-**Example  1** - Copied JSON text
+**Example  1** - Select and Copy JSON in HE Dashboard
 ***
-<a href="https://community.hubitat.com/uploads/default/original/3X/6/0/608aecc616652e8f65d47d6c52dd8c98dbbb0a7f.png"><img src="https://community.hubitat.com/uploads/default/original/3X/6/0/608aecc616652e8f65d47d6c52dd8c98dbbb0a7f.png" width=50%></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/01_copy-from-he.png"><img src="https://hubitat.ezeek.us/smartly-wiki/01_copy-from-he.png" width=auto></a>
 
 
 
 <br><br>
 
 ***
-**Example 2** - Pasted JSON in Smartly input box
+**Example 2** - Pasted JSON in smartly JSON box
 ***
-<a href="https://community.hubitat.com/uploads/default/original/3X/f/1/f16a116990e61948e9b87040c65dd580736437c6.png"><img src="https://community.hubitat.com/uploads/default/original/3X/f/1/f16a116990e61948e9b87040c65dd580736437c6.png" width=50%></a>
-
-
-
+<a href="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" border=1><img src="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" width=auto></a>
 
 <br><br>
 
 ***
-**Example 4** - Tile editor options (and behind it, the clickable preview grid)
+**Example 3** - After clicking 'Update', preview grid and 'settings' gear are shown.
 ***
-<a href="https://community.hubitat.com/uploads/default/original/3X/7/2/721a0ff7559fed0337921daf7926babdacdaaf2b.png"><img src="https://community.hubitat.com/uploads/default/original/3X/7/2/721a0ff7559fed0337921daf7926babdacdaaf2b.png" width=50%></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png"><img src="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png" width=auto></a>
 
 <br><br>
 
 ***
-### Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>
+**Example 4** - Editing a tile by clicking on it within the preview grid.
+***
+<a href="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png"><img src="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png" width=auto></a>
+
+<br><br>
+
+***
+**Example 5** - smartly dashboard settings dialog, by clicking on the 'settings' gear.
+***
+<a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=auto></a>
+
+<br><br>
+
+***
+### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Settings" >Settings</a>
 ***
