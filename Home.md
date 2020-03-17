@@ -1,6 +1,8 @@
 ### smartly!
 
-I'm a huge fan of Hubitat and the concept of local automation, but as a web developer (with a graphic design background) I felt Hubitat developers were in need of an assist with looks of the Dashboard.  It was also difficult to see users come and go with the single gripe that the HE Dashboard wasn't modern, especially when compared to SmartThings, Actiontiles, etc.  With this in mind, and with the help of an excellent team of testers and new friends over the past two months, it's been expanded into a user-friendly skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
+I'm a huge fan of Hubitat and the concept of local automation, so it was tough seeing soo many users come and go with the gripe that the HE Dashboard wasn't modern, especially when compared to SmartThings, ActionTiles, etc.  Sure, HE developers allow Custom CSS so you can do anything you'd like with it, but along with a few basic shortcomings there was no consistent design and no consistent way to 'skin' the dashboard.  
+
+With this in mind, and with the help of an excellent team of testers and new friends over the past two months, we've built a user-friendly skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
 
 _These skins use image and font assets that are hosted on a CloudFlare mirrored server.  A docker-based locally hosted option with JSinject intelligent switching between local and cloud assets is in development_ (_see_ **<a href="#roadmap">Roadmap</a>**)
 
