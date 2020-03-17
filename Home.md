@@ -1,6 +1,6 @@
-I'm a huge fan of Hubitat and the concept of local automation, but as a web developer (with a graphic design background) I couldn't sleep at night at the mere thought of the stock HE dashboard.  I built a decent looking dash for my purposes, as HE give us the ability to drop our own CSS in there.  
+I'm a huge fan of Hubitat and the concept of local automation, but as a web developer (with a graphic design background) I couldn't sleep at night with how the stock HE dashboard looks.  I built a decent looking dash for my purposes, which isn't too difficult because HE give us the ability to use our own CSS.  
 
-Initially I shared my JSON with some cobbled instructions, but with the help of a team of testers and fellow developers over the past two months, I built it into an extensible skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
+Initially I shared my JSON with some cobbled together instructions, but with the help of a team of testers and fellow developers over the past two months, I built it into an extensible skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
 ***
 ### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Instructions" >Instructions</a>
 ***
@@ -26,6 +26,13 @@ Initially I shared my JSON with some cobbled instructions, but with the help of 
 
 insert 5-6 screenshots
 
+
+## Future
+* Create custom skins and point smartly to your own github account (or others).
+* Docker-image for local storage of skin assets.
+* JSinject Device Driver for intelligently switching between using local or cloudflare hosted assets.
+
+<br><br>
 
 ***
 ### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Instructions" >Instructions</a>
