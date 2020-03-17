@@ -31,8 +31,8 @@ insert 5-6 screenshots
 
 
 ## Roadmap
-* Create custom skins and point smartly to your own github account (or others).
-* Docker-image for local storage of skin assets.
+* Allow for use of forked smartly-skin GitHub repos (make your own skins!)
+* Docker-based image prebuilt specifically for local storage of all required skin assets.
 * JSinject Device Driver for intelligently switching between using local or cloudflare hosted assets.
 
 <br><br>
