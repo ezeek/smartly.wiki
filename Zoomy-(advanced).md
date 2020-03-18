@@ -1,5 +1,9 @@
 _Can't find your device in the '**Calibrate my Dashboard**' list or the device calibration isn't working?_  **Let me know, then use zoomy!**
 
+***
+### Back: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>
+***
+
 ## Introduction ##
 (_see_ **Example 1a-1b**) Without any screen zoom calibration, you may notice your tiles do not fit the screen 100% perfectly. 
 
@@ -99,3 +103,7 @@ _zoomy tile has been added, has calibrated your screen and is displaying the cal
 **Example 5b** - after (landscape)
 ***
 <a href="https://community.hubitat.com/uploads/default/original/3X/e/6/e6b69997770134ad66f7afb02d6de27b29d04e83.jpeg"><img src="https://community.hubitat.com/uploads/default/original/3X/e/6/e6b69997770134ad66f7afb02d6de27b29d04e83.jpeg" width=75%></a>
+
+***
+### Back: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>
+***
