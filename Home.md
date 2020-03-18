@@ -1,3 +1,7 @@
+***
+### Next: <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>
+***
+
 ## introducing smartly!
 
 > "Make it prettier and more 'marketable', hubitat sales will increase, hubitat will hire more developers that fix all the things, smartly ends up being unnecessary."
@@ -9,12 +13,7 @@ I'm a huge fan of Hubitat, what it stands for and the concept of local automatio
 With this in mind, and with the help of an excellent team of testers and new friends over the past two months, we've built a user-friendly skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
 
 _These skins use image and font assets that are hosted on a CloudFlare mirrored server.  A docker-based locally hosted option with JSinject intelligent switching between local and cloud assets is in development_ (_see_ **<a href="#roadmap">Roadmap</a>**)
-
-***
-### Next: <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>
-***
-
-
+<br><br>
 ## Quickstart
 _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanced' tab > 'Layout' tab_
 * Visit https://hubitat.ezeek.us/smartly
