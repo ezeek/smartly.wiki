@@ -8,10 +8,10 @@ This is where we'll start with a screenshot of the preview grid with the gear hi
 ### Calibrate my Device
 What is does, how to use it, what to expect, note.
 
-### 2 column
+### Force Display 2 Columns Wide
 What this does, how to use it, what to expect, note.
 
-### Zoomy
+### Add ZOOMY
 What this does, how to use it, what to expect, note.
 
 <a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=auto></a>
