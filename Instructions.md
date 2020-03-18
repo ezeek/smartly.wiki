@@ -27,7 +27,7 @@ You'll be presented with a preview grid of dashboard, and a settings 'gear' for 
 * If changes are made, be sure to click 'Save' and ' *Update* ' your JSON again.
 
 ### • Click 'Copy to Clipboard' ###
-* Back in your HE Dashboard, in the *Settings* > *Advanced* > *Layout* tab, DELETE all the previous JSON code and paste the updated JSON.
+* Back in your HE Dashboard, in the *Settings* > *Advanced* > *Layout* tab, DELETE all the previous JSON code and PASTE the updated JSON that had been copied to your clipboard.
 * Click ' *Save Layout JSON* '.
 * REFRESH your Dashboard, or if the HE app, back out of the dashboard and re-open it.
 
