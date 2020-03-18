@@ -1,7 +1,9 @@
 'Dashboard Settings' in smartly is a work in progress.  There are dashboard-wide features being developed that are not yet ready for release (colors, icons, mods) _Stay tuned and thanks for your patience._
 
 ***
-### Next: <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a><br>
+| Back: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>  | Next: <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
+|-|-|
+
 _Zoomy should only be used as a last-resort for per-device dashboard calibration._
 ***
 
