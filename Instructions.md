@@ -5,7 +5,7 @@ _Before using this utility, BACKUP your existing JSON for each Dashboard you pla
 
 * On your HE Dashboard, click the 'gear' icon (*settings*).
 * It is recommended you click the *Settings* > *Advanced* > *CSS* tab, select and DELETE all your existing CSS before proceeding. 
-* Go to *Settings* > *Advanced* > *Layout* and copy all of the text within the text area of the Layout JSON page. (_see_ **Example 1**)
+* Go to *Settings* > *Advanced* > *Layout* and copy all of the text within the text area of the Layout JSON page. (_see_ **<a href="https://hubitat.ezeek.us/smartly-wiki/01_copy-from-he.png" target=smartly-example>Example 1</a>**)
 * Open https://hubitat.ezeek.us/smartly in another browser tab.
 * Paste the copied JSON into the ' *Your Layout JSON* ' text area of 'smartly' in that browser tab. (_see_ **Example 2**)
 * Choose the skin you would like to use or leave it as the default.
