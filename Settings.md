@@ -39,7 +39,7 @@ If your device viewport (_different from screen resolution_) is over 375px wide,
 
 <br><br>
 
-**Example 2** - The dashboard settings dialog.<br><br>
+**Example 2** - The dashboard settings dialog, 'add ZOOMY' checkbox.<br><br>
 <a href="https://hubitat.ezeek.us/smartly-wiki/ex_add-zoomy.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_add-zoomy.png" width=auto></a>
 
 
