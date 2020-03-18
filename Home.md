@@ -43,10 +43,10 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 <a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=45%></a>
 
 ## Roadmap
-* Allow for use of forked smartly-skin GitHub repos (make your own skins!)
-* Docker-based image prebuilt specifically for local storage of all required skin assets.
-* JSinject Device Driver for intelligently switching between using local or cloudflare hosted assets.
-* We have a 'developer' theme in the works that enables full css targeting of the parent tile div, using nothing but CSS and HE's JSON without using psuedo classes or JSinject.  _stay tuned_
+* [built, testing] Make your own skins!  Extensible and dead-simple skin creation. (_see_ **<a href="https://github.com/ezeek/smartly-skins">smartly-skins repo</a>**)
+* [in development] Docker-based image, prebuilt specifically for local storage of all required skin assets.
+* [in development] JSinject Device Driver for intelligently switching between using local or cloudflare hosted assets.
+* [proof of concept done] We have a 'developer' theme in the works that enables full css targeting of the parent tile div, using nothing but CSS and HE's JSON without using psuedo classes or JSinject.  _stay tuned_
 * Allow 5200+ material icon chooser to be used per tile TYPE to set default tile type icons.
 * Allow simple color and border changes per tile and per tile state.
 * Allow replacement of titles on 'thermostat', 'dashboard links' and others that are non-standard.
