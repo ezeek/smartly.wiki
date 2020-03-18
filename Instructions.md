@@ -1,7 +1,13 @@
 **Tip:** Scroll down and take a look at the <a href="#examples">Example images</a> before starting to get orientated.
+
+> "Let us know if any instructions could use improvement. Thanks!"
+
 ***
 ### Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>
 ***
+
+## Let's get started
+
 _Before using this utility, BACKUP your existing JSON for each Dashboard you plan to work with._
 
 * On your HE Dashboard, click the 'gear' icon (*settings*).
@@ -13,14 +19,14 @@ _Before using this utility, BACKUP your existing JSON for each Dashboard you pla
 * Choose the settings you wish to update (see *Update Options* below).  ***It is highly recommended you leave all options checked.***
 
 
-### Click 'Update' ###
+### • Click 'Update' ###
 You'll be presented with a preview grid of dashboard, and a settings 'gear' for additional dashboard-wide settings. (_see_ **Example 3**)
 
 * By clicking on a tile in the preview grid, you will be given options to change/replace titles, icons and to add labels (if applicable). (_see_ **Example 4**)
 * The 'settings' gear to the top-right of the preview grid opens the 'Settings' page. (_see_ **Example 5**)
 * If changes are made, be sure to click 'Save' and ' *Update* ' your JSON again.
 
-### Click 'Copy to Clipboard' ###
+### • Click 'Copy to Clipboard' ###
 * Back in your HE Dashboard, in the *Settings* > *Advanced* > *Layout* tab, DELETE all the previous JSON code and paste the updated JSON.
 * Click ' *Save Layout JSON* '.
 * REFRESH your Dashboard, or if the HE app, back out of the dashboard and re-open it.
@@ -31,11 +37,15 @@ _If within the HE app, back out and click back in to your Dashboard._
 ***
 
 ### Note: 'half height' tiles and your first update
+> "This may take a little legwork to go through and rearrange on the new open real estate, but you'll only have to do this once."
+
 (_see_ **Example 6**) After updating your JSON for the first time, many tiles that were 1x1 will now be 'half height'. This allows for simple tiles with short titles (or tiles with shortened replacement titles) to take up less space. Some require more space, like dimmers, thermostats, etc which will be set as 2x height (square) by default. To make any tile square again, simply make the tile 2x height. This may take a little legwork to go through and rearrange on the new open real estate, but you'll only have to do this once.
 
 After getting things how you'd like them, run your JSON through smartly again to ensure your grid rows and columns are re-calculated correctly.  Additionally, this is a good time to shorten any titles that wrap to 2 lines but otherwise would look great as a half-height tile.  
 
 ### Note: Update Options
+> "Sorry, no changes allowed until we have our color templates finalized in the skins."
+
 (_see_ **Example 2**) I recommend keeping everything as defaults for now.  As you become more experienced with using smartly, using these options you can mix different skins, potentially using colors, fonts and/or styling from another.
 
 * [default] **Tile Color Templates (custom Colors)** - updates all of the color templates for tile types and their corresponding states from 'smartly-base' skin and any selected skin you've chosen.
