@@ -29,7 +29,7 @@ You'll be presented with a preview grid of dashboard, and a settings 'gear' for 
 ***
 
 ### Note: 'half height' tiles and your first update
-After updating your JSON for the first time, many tiles that were 1x1 will now be 'half height'. This allows for simple tiles with short titles (or tiles with shortened replacement titles) to take up less space. Some require more space, like dimmers, thermostats, etc which will be set as 2x height (square) by default. To make any tile square again, simply make the tile 2x height. This may take a little legwork to go through and rearrange on the new open real estate, but you'll only have to do this once.
+(_see_ **Example 6**) After updating your JSON for the first time, many tiles that were 1x1 will now be 'half height'. This allows for simple tiles with short titles (or tiles with shortened replacement titles) to take up less space. Some require more space, like dimmers, thermostats, etc which will be set as 2x height (square) by default. To make any tile square again, simply make the tile 2x height. This may take a little legwork to go through and rearrange on the new open real estate, but you'll only have to do this once.
 
 After getting things how you'd like them, run your JSON through smartly again to ensure your grid rows and columns are re-calculated correctly.  Additionally, this is a good time to shorten any titles that wrap to 2 lines but otherwise would look great as a half-height tile.  
 
