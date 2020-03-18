@@ -28,7 +28,7 @@ _This is an experimental feature._ If you cannot find your device or a particula
 We've put together a database of over 150 commonly used devices to be easily selected for automated dashboard calibration.  By selecting your device in this field, smartly will make intelligent visual choices and calculations for each selected device and each orientation so that regardless of the device you are viewing your dashboard with, it will look 'app-like'.
 
 ### Force Display 2 Columns Wide
-If your device viewport (_different from screen resolution_) is over 375px wide, smartly may determine that your dashboard should display 3 columns wide.  If you prefer to show 2 columns wide, add your device here.
+If your device viewport (_different from screen resolution_) is over 375px wide, smartly may determine that your dashboard should display 3 columns wide.  If you prefer to show 2 columns wide, _also_ add your device here.
 
 ### Add ZOOMY (_see_ **Example 2**)
 If your device isn't in our database, or you would like to build your own advanced CSS media query using smartly, you can temporarily add 'zoomy' calibration helper tile to do all the math and provide you with the CSS needed to get the job done.  _This should be used as a last resort, as we'd prefer to simply <a href="#report-a-calibration-issue-or-missing-calibration">add your device to the database</a> so others may use it._
