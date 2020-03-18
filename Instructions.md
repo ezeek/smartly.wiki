@@ -54,14 +54,14 @@ I recommend keeping everything as defaults for now.  As you become more experien
 ***
 **Example 2** - Pasted JSON in smartly JSON box
 ***
-<a href="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" border=1><img src="https://hubitat.ezeek.us/smartly-wiki/02x_paste-to-smartly.png" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" border=1><img src="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly copy.png" width=auto></a>
 
 <br><br>
 
 ***
 **Example 3** - After clicking 'Update', preview grid and 'settings' gear are shown.
 ***
-<a href="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png"><img src="https://hubitat.ezeek.us/smartly-wiki/03x_smartly-update.png" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png"><img src="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update copy.png" width=auto></a>
 
 <br><br>
 
