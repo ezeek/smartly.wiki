@@ -29,13 +29,13 @@ _These skins use image and font assets that are hosted on a CloudFlare mirrored 
 
 ## Screenshots
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/ex_stock-preupdate.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_stock-preupdate.png" width=49% align=left></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/ex_stock-preupdate.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_stock-preupdate.png" width=45% align=left></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/ex_stock-postupdate.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_stock-postupdate.png" width=49% align=left></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/ex_stock-postupdate.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_stock-postupdate.png" width=45%></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png"><img src="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png" width=49% align=left></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png"><img src="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png" width=45% align=left></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=49% align=left></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=45%></a>
 
 ## Roadmap
 * Allow for use of forked smartly-skin GitHub repos (make your own skins!)
