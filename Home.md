@@ -22,6 +22,8 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 * Click 'Update'.
 * Click 'copy to clipboard' and paste back into your HE Dashboard 'Layout JSON'.
 * 'Save JSON' and **refresh** (or when using HE app, back out and click back into your dashboard).
+<br>
+<a href="https://hubitat.ezeek.us/smartly-wiki/ex_quickstart.mp4"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_quickstart.png" width=50%></a>
 
 ## Features
 * Title replacement/customization.
