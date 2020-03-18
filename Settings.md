@@ -14,7 +14,7 @@ What this does, how to use it, what to expect, note.
 ### Zoomy
 What this does, how to use it, what to expect, note.
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=auto></a>
 
 ***
 ### Next: <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a><br>
