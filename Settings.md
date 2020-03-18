@@ -1,8 +1,8 @@
 'Dashboard Settings' in smartly is a work in progress.  There are dashboard-wide features being developed that are not yet ready for release (colors, icons, mods) _Stay tuned and thanks for your patience._
 
 ***
-| Back: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>  | Next: <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
-|-|-|
+| <a href="https://github.com/ezeek/smartly/wiki/Home" >Home</a> | <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>  | *Settings* | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
+|-|-|-|-|
 
 _Zoomy should only be used as a last-resort for per-device dashboard calibration._
 ***
@@ -54,6 +54,8 @@ If you have selected your device and the screen doesn't appear to be calibrated,
 5. Either create a new issue here on GitHub or post to the release thread in hubitat forums with all of the above information and screenshots.  We will use this information to update our device database and improve on this feature.
 
 ***
-### Next: <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a><br>
+| <a href="https://github.com/ezeek/smartly/wiki/Home" >Home</a> | <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>  | *Settings* | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
+|-|-|-|-|
+
 _Zoomy should only be used as a last-resort for device calibration._
 ***
