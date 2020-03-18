@@ -85,9 +85,10 @@ _This is where you'll select your device (if available) within 'Calibrate my Dev
 
 ***
 **Example 6** - After 'copy to clipboard' and pasting your updated 'Layout JSON' back into HE.  'Save JSON' and REFRESH.
+
+**Note:** As smartly has optimized the tile height for 'half-height' tiles, you'll now have more real estate to work with. Some tiles have long titles that wrap into the second line and push the icon down, but **don't let that discourage you** from leaving them as half-height!  Make note of them and you can shorten the titles later.
 ***
 
-Note: As smartly has optimized the tile height for 'half-height' tiles, you'll now have more real estate to work with. Some tiles have long titles that wrap into the second line and push the icon down, but **don't let that discourage you** from leaving them as half-height!  Make note of them and you can shorten the titles later.
 
 <a href="https://hubitat.ezeek.us/smartly-wiki/06_postsave.png"><img src="https://hubitat.ezeek.us/smartly-wiki/06_postsave.png" width=auto></a>
 
@@ -95,9 +96,11 @@ Note: As smartly has optimized the tile height for 'half-height' tiles, you'll n
 
 ***
 **Example 7** - After rearranging tiles and adding some text tiles for labels, etc it's time to copy and paste your HE JSON into smartly again and doing another 'Update'.  This time we'll replace those long titles!
+
+**Note:** Through the use of color and icons, many times you'll be able to remove words from the titles of tiles and simplify your titles.
 ***
 
-Note: Through the use of color and icons, many times you'll be able to remove words from the titles of tiles and simplify your titles.
+
 
 <a href="https://hubitat.ezeek.us/smartly-wiki/06_after-pretitle.png"><img src="https://hubitat.ezeek.us/smartly-wiki/06_after-pretitle.png" width=auto></a>
 
