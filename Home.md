@@ -29,7 +29,11 @@ _These skins use image and font assets that are hosted on a CloudFlare mirrored 
 
 ## Screenshots
 
-insert 5-6 screenshots
+<a href="https://hubitat.ezeek.us/smartly-wiki/ex_studio-dark.jpeg"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_studio-dark.jpeg" width=33%></a>
+
+<a href="https://hubitat.ezeek.us/smartly-wiki/ex_wander.jpeg"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_wander.jpeg" width=33%></a>
+
+<a href="https://hubitat.ezeek.us/smartly-wiki/ex_studio-dark.jpeg"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_studio-dark.jpeg" width=33%></a>
 
 
 ## Roadmap
