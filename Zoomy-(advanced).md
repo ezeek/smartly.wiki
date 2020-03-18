@@ -1,4 +1,4 @@
-_Can't find your device in the 'device calibration' list or the device calibration isn't working?_  **Let me know, then use zoomy!**
+_Can't find your device in the '**Calibrate my Dashboard**' list or the device calibration isn't working?_  **Let me know, then use zoomy!**
 
 ## Introduction ##
 Without any screen zoom calibration, you may notice your tiles do not fit the screen 100% perfectly (_see_ **Example 1a-1b**). Though we've developed a 'device calibration' system using a database of devices, widths and heights, depending on the device and some other factors it's possible it might not work or we don't have the device specs.  That is why we've built zoomy, a tool that generates the calibrated CSS for you based on the device you're using.
