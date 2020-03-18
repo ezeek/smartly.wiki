@@ -1,3 +1,4 @@
+**Tip:** Scroll down and take a look at the Example images before starting to get orientated.
 ***
 ### Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>
 ***
@@ -42,6 +43,7 @@ After getting things how you'd like them, run your JSON through smartly again to
 * [default] **Recommended settings (grid gap, rounded corners, etc)** - required in order to have smartly curated design alignment of elements within tiles.
 
 <br><br>
+## Examples
 
 ***
 **Example  1** - 'Select All' and copy your 'Layout JSON' to your clipboard.
