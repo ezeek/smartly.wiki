@@ -1,5 +1,7 @@
+***
 | *Home* | <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
 |-|-|-|-|
+***
 
 ## Introducing smartly!
 
@@ -52,6 +54,7 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 * Allow replacement of titles on 'thermostat', 'dashboard links' and others that are non-standard.
 
 <br><br>
-
+***
 | *Home* | <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
 |-|-|-|-|
+***
