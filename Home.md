@@ -41,6 +41,7 @@ _These skins use image and font assets that are hosted on a CloudFlare mirrored 
 * Allow for use of forked smartly-skin GitHub repos (make your own skins!)
 * Docker-based image prebuilt specifically for local storage of all required skin assets.
 * JSinject Device Driver for intelligently switching between using local or cloudflare hosted assets.
+* We have a 'developer' theme in the works that enables full css targeting of the parent tile div, using nothing but CSS and HE's JSON without using psuedo classes or JSinject.  _stay tuned_
 
 <br><br>
 
