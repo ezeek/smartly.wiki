@@ -107,5 +107,12 @@ Note: Through the use of color and icons, many times you'll be able to remove wo
 <br><br>
 
 ***
+**Example 9** - Try a different skin! _Skin tile template colors are in active development._
+***
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_coastal.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_coastal.png" width=auto></a>
+
+<br><br>
+
+***
 ### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Settings" >Settings</a>
 ***
