@@ -14,7 +14,7 @@ The option to add the 'ZOOMY' helper tile is within the smartly dashboard settin
 
 Once you're copied and pasted your newly update JSON into your HE Dashboard, Saved JSON and refreshed you'll see the ZOOMY tile has been installed.  (_see_ **Example 3**)
 
-On each device you plan on using with your dashboard, open that dashboard within a browser or the HE app. (_see_ **Example 3**) Copy and paste the code displayed in the red ZOOMY tile and paste it to the end of your dashboard CSS ('settings' gear > advanced > CSS) after the "CUSTOM CSS BELOW THIS LINE" text. If you'd also like to calibrate your device for landscape, turn the device sideways and copy that code as well to the next open line of your CSS. Repeat this process for all devices and all orientations.  So long as each of your dashboards are using recommended settings and using the same skin, this CSS code can be used for all of your dashboards.
+On each device you plan on using with your dashboard, open that dashboard within a browser or the HE app. (_see_ **Example 4**) Copy and paste the code displayed in the red ZOOMY tile and paste it to the end of your dashboard CSS ('settings' gear > advanced > CSS) after the "CUSTOM CSS BELOW THIS LINE" text. If you'd also like to calibrate your device for landscape, turn the device sideways and copy that code as well to the next open line of your CSS. Repeat this process for all devices and all orientations.  So long as each of your dashboards are using recommended settings and using the same skin, this CSS code can be used for all of your dashboards.
 
 ## Example ##
 From my dashboard CSS (_see_ **Example 4**)
