@@ -28,7 +28,6 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 * All skins carefully designed to allow for 'half height' tiles (smarter use of space).
 * HE dashboard UI facelift (with focus on useable mobile design).
 
-
 ## Screenshots
 
 <a href="https://hubitat.ezeek.us/smartly-wiki/ex_stock-preupdate.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_stock-preupdate.png?1" width=45% align=left></a>
@@ -44,6 +43,9 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 * Docker-based image prebuilt specifically for local storage of all required skin assets.
 * JSinject Device Driver for intelligently switching between using local or cloudflare hosted assets.
 * We have a 'developer' theme in the works that enables full css targeting of the parent tile div, using nothing but CSS and HE's JSON without using psuedo classes or JSinject.  _stay tuned_
+* Allow 5200+ material icon chooser to be used per tile TYPE to set default tile type icons.
+* Allow simple color and border changes per tile and per tile state.
+* Allow replacement of titles on 'thermostat', 'dashboard links' and others that are non-standard.
 
 <br><br>
 
