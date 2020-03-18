@@ -6,6 +6,9 @@ _Zoomy should only be used as a last-resort for per-device dashboard calibration
 ***
 
 ## Calibration
+
+> "Your dashboard should end up looking like an app, not a website."
+
 _This is an experimental feature._ If you cannot find your device or a particular device calibration doesn't appear to be working, please: <a href="#report-a-calibration-issue-or-missing-calibration">Report a calibration issue or missing calibration</a>
 
 **OLD METHOD:**
@@ -21,22 +24,23 @@ _This is an experimental feature._ If you cannot find your device or a particula
 * smartly automatically determines the visually best number of columns to show per device, per orientation.
 * profit.
 
-Instead of having to create a separate dashboard for each device , you'll notice the tiles width-wise on your device are perfectly sized to allow the visually correct number of tile columns with additional padding to the right. The idea is that your dashboard should end up looking like an app, not a website. The CSS code that's displayed in the red 'zoomy' helper tile is the current code being used to achieve that visually perfect size. To see it in action, change the size of your browser window while viewing your dashboard.
-
-
-
-### Calibrate my Device
-**What does it do?** We've put together a database of over a 150 commonly used device 
+### Calibrate my Dashboard
+We've put together a database of over 150 commonly used devices to be easily selected for automated dashboard calibration.  By selecting your device in this field, smartly will make intelligent visual choices and calculations for each selected device and each orientation so that regardless of the device you are viewing your dashboard with, it will look 'app-like'.
 
 ### Force Display 2 Columns Wide
-What this does, how to use it, what to expect, note.
+If your device viewport (_different from screen resolution_) is over 375px wide, smartly may determine that your dashboard should display 3 columns wide.  If you prefer to show 2 columns wide, add your device here.
 
-### Add ZOOMY
-What this does, how to use it, what to expect, note.
+### Add ZOOMY (_see_ **Example 2**)
+If your device isn't in our database, or you would like to build your own advanced CSS media query using smartly, you can temporarily add 'zoomy' calibration helper tile to do all the math and provide you with the CSS needed to get the job done.  _This should be used as a last resort, as we'd prefer to simply add your device to the database so others may use it._
 
 ## Examples
-**Example 1** - The dashboard settings dialog.
+**Example 1** - The dashboard settings dialog.<br><br>
 <a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=auto></a>
+
+<br><br>
+
+**Example 1** - The dashboard settings dialog.<br><br>
+<a href="https://hubitat.ezeek.us/smartly-wiki/ex_add-zoomy.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_add-zoomy.png" width=auto></a>
 
 
 ## Report a calibration issue or missing calibration
