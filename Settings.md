@@ -31,7 +31,7 @@ We've put together a database of over 150 commonly used devices to be easily sel
 If your device viewport (_different from screen resolution_) is over 375px wide, smartly may determine that your dashboard should display 3 columns wide.  If you prefer to show 2 columns wide, add your device here.
 
 ### Add ZOOMY (_see_ **Example 2**)
-If your device isn't in our database, or you would like to build your own advanced CSS media query using smartly, you can temporarily add 'zoomy' calibration helper tile to do all the math and provide you with the CSS needed to get the job done.  _This should be used as a last resort, as we'd prefer to simply add your device to the database so others may use it._
+If your device isn't in our database, or you would like to build your own advanced CSS media query using smartly, you can temporarily add 'zoomy' calibration helper tile to do all the math and provide you with the CSS needed to get the job done.  _This should be used as a last resort, as we'd prefer to simply <a href="#report-a-calibration-issue-or-missing-calibration">add your device to the database</a> so others may use it._
 
 ## Examples
 **Example 1** - The dashboard settings dialog.<br><br>
@@ -39,7 +39,7 @@ If your device isn't in our database, or you would like to build your own advanc
 
 <br><br>
 
-**Example 1** - The dashboard settings dialog.<br><br>
+**Example 2** - The dashboard settings dialog.<br><br>
 <a href="https://hubitat.ezeek.us/smartly-wiki/ex_add-zoomy.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_add-zoomy.png" width=auto></a>
 
 
