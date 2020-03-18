@@ -2,7 +2,7 @@
 ### Next: <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>
 ***
 
-## introducing smartly!
+## Introducing smartly!
 
 > "Make it prettier and more 'marketable', hubitat sales will increase, hubitat will hire more developers that fix all the things, smartly ends up being unnecessary."
 
