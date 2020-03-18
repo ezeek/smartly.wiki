@@ -97,7 +97,7 @@ _This is where you'll select your device (if available) within 'Calibrate my Dev
 ***
 **Example 7** - After rearranging tiles and adding some text tiles for labels, etc it's time to copy and paste your HE JSON into smartly again and doing another 'Update'.  This time we'll replace those long titles!
 
-**Note:** Through the use of color and icons, many times you'll be able to remove words from the titles of tiles and simplify your titles.
+**Note:** By default, many of your tiles will have very descriptive names like "Basement West Smoke Detector" or "Front Door Schlage Lock".  I challenge you to rely on the tile colors and icons to tell the story of the tile, and shorten the title to "Front Door".  Even with that short title, it will _obviously_ be your lock based on the icon and the color of the tile.  Do this often and you'll take full advantage of smartly.
 ***
 
 
