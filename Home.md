@@ -7,7 +7,7 @@ With this in mind, and with the help of an excellent team of testers and new fri
 _These skins use image and font assets that are hosted on a CloudFlare mirrored server.  A docker-based locally hosted option with JSinject intelligent switching between local and cloud assets is in development_ (_see_ **<a href="#roadmap">Roadmap</a>**)
 
 ***
-### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Instructions" >Instructions</a>
+### Next: <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>
 ***
 
 
@@ -40,5 +40,5 @@ insert 5-6 screenshots
 <br><br>
 
 ***
-### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Instructions" >Instructions</a>
+### Next: <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>
 ***
