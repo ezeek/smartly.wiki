@@ -25,6 +25,7 @@ You'll be presented with a preview grid of dashboard, and a settings 'gear' for 
 * REFRESH your Dashboard, or if the HE app, back out of the dashboard and re-open it.
 
 ### Did you remember to refresh your dashboard after saving your updated JSON?
+_If within the HE app, back out and click back in to your Dashboard._
 
 ***
 
@@ -34,16 +35,16 @@ You'll be presented with a preview grid of dashboard, and a settings 'gear' for 
 After getting things how you'd like them, run your JSON through smartly again to ensure your grid rows and columns are re-calculated correctly.  Additionally, this is a good time to shorten any titles that wrap to 2 lines but otherwise would look great as a half-height tile.  
 
 ### Note: Update Options
-I recommend keeping everything as defaults for now.  As you become more experienced with using smartly, using these options you can mix different skins, potentially using colors, fonts and/or styling from another.
+(_see_ **Example 2**) I recommend keeping everything as defaults for now.  As you become more experienced with using smartly, using these options you can mix different skins, potentially using colors, fonts and/or styling from another.
 
-* [default] **Tile Color Templates (custom Colors)** - updates all of the color templates for different tile types and their corresponding states.
-* [default] **CSS (formatting and icons)** - updates your dashboard using the the 'smartly base' styles with some default icon replacements, visual enhancements and UI enhancements.
-* [default] **Recommended settings (grid, spacing, rounded corners, etc)** - required in order to have perfect alignment of elements within tiles.
+* [default] **Tile Color Templates (custom Colors)** - updates all of the color templates for tile types and their corresponding states from 'smartly-base' skin and any selected skin you've chosen.
+* [default] **CSS (formatting and icons)** - updates visual styles with default icon replacements, visual enhancements and UI enhancements from 'smartly-base' skin and any selected skin you've chosen.
+* [default] **Recommended settings (grid gap, rounded corners, etc)** - required in order to have smartly curated design alignment of elements within tiles.
 
 <br><br>
 
 ***
-**Example  1** - Select and Copy JSON in HE Dashboard
+**Example  1** - 'Select All' and copy your 'Layout JSON' to your clipboard.
 ***
 <a href="https://hubitat.ezeek.us/smartly-wiki/01_copy-from-he.png"><img src="https://hubitat.ezeek.us/smartly-wiki/01_copy-from-he.png" width=auto></a>
 
@@ -52,35 +53,38 @@ I recommend keeping everything as defaults for now.  As you become more experien
 <br><br>
 
 ***
-**Example 2** - Pasted JSON in smartly JSON box
+**Example 2** - Paste your 'Layout JSON' into smartly 'Your Layout JSON' box and click 'Update'.
 ***
 <a href="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" border=1><img src="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly copy.png" width=auto></a>
 
 <br><br>
 
 ***
-**Example 3** - After clicking 'Update', preview grid and 'settings' gear are shown.
+**Example 3** - Dashboard preview grid and 'dashboard settings' gear are shown.<br><br>
+_At this point you can either just click 'copy to clipboard' or make changes, 'Update' again and then 'copy to clipboard'._
 ***
+
 <a href="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png"><img src="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update copy.png" width=auto></a>
 
 <br><br>
 
 ***
-**Example 4** - Editing a tile by clicking on it within the preview grid.
+**Example 4** - Edit a tile by clicking on it within the preview grid.
 ***
 <a href="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png"><img src="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png" width=auto></a>
 
 <br><br>
 
 ***
-**Example 5** - smartly dashboard settings dialog, by clicking on the 'settings' gear.
+**Example 5** - Edit the Dashboard Settings by clicking on the 'settings' gear.<br><br>
+_This is where you'll select your device (if available) within 'Calibrate my Device' feature._ (_see_ <a href="https://github.com/ezeek/smartly/wiki/Settings">Settings</a>)
 ***
 <a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=auto></a>
 
 <br><br>
 
 ***
-**Example 6** - after replacing JSON in HE with your updated JSON from your clipboard, saving and REFRESHING.
+**Example 6** - After 'copy to clipboard' and pasting your updated 'Layout JSON' back into HE.  'Save JSON' and REFRESH.
 ***
 
 Note: As smartly has optimized the tile height for 'half-height' tiles, you'll now have more real estate to work with. Some tiles have long titles that wrap into the second line and push the icon down, but **don't let that discourage you** from leaving them as half-height!  Make note of them and you can shorten the titles later.
