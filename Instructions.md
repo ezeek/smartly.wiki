@@ -111,6 +111,9 @@ Note: Through the use of color and icons, many times you'll be able to remove wo
 ***
 <a href="https://hubitat.ezeek.us/smartly-wiki/09_coastal.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_coastal.png" width=auto></a>
 
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_studio-dark.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_studio-dark.png" width=auto></a>
+
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png" width=auto></a>
 <br><br>
 
 ***
