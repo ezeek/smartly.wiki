@@ -100,7 +100,7 @@ Note: Through the use of color and icons, many times you'll be able to remove wo
 <br><br>
 
 ***
-**Example 8** - after replacing JSON in HE with your updated JSON from your clipboard, saving and REFRESHING.
+**Example 8** - After shortening a few titles, you'll start to see the potential of smartly.
 ***
 <a href="https://hubitat.ezeek.us/smartly-wiki/07_after-posttitle.png"><img src="https://hubitat.ezeek.us/smartly-wiki/07_after-posttitle.png" width=auto></a>
 
