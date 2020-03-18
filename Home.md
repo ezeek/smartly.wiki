@@ -4,7 +4,7 @@
 
 I'm a huge fan of Hubitat, what it stands for and the concept of local automation.  Sadly, when compared to SmartThings, ActionTiles, etc the dashboard was lacking a modern feel. Sure, HE developers allowed Custom CSS so you can do anything you'd like with it, but along with a few basic shortcomings there was no consistent design and no consistent way to 'skin' the dashboard.
 
-> "Let's face it, the stock HE dashboard is a turd. Let's give HE an assist to get them over the hump."
+> "Let's face it, the stock HE dashboard isn't pretty. Let's give HE an assist to get them over the hump."
 
 With this in mind, and with the help of an excellent team of testers and new friends over the past two months, we've built a user-friendly skin engine.  I hope you'll enjoy using smartly, and I hope you'll continue to support the development by reporting issues and with your patience.
 
