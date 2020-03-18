@@ -3,8 +3,8 @@
 > "Let us know if any instructions could use improvement. Thanks!"
 
 
-| Back: <a href="https://github.com/ezeek/smartly/wiki/Home" >Home</a>  | Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>     |
-|-|-|
+| <a href="https://github.com/ezeek/smartly/wiki/Home" >Home</a> | *Instructions*  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
+|-|-|-|-|
 
 
 ## Let's get started
@@ -57,8 +57,8 @@ After getting things how you'd like them, run your JSON through smartly again to
 
 <br><br>
 
-| Back: <a href="https://github.com/ezeek/smartly/wiki/Home" >Home</a>  | Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>     |
-|-|-|
+| <a href="https://github.com/ezeek/smartly/wiki/Home" >Home</a> | *Instructions*  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
+|-|-|-|-|
 
 <br><br>
 ## Examples
@@ -143,5 +143,5 @@ _This is where you'll select your device (if available) within 'Calibrate my Dev
 <a href="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png" width=auto></a>
 <br><br>
 
-| Back: <a href="https://github.com/ezeek/smartly/wiki/Home" >Home</a>  | Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>     |
-|-|-|
+| <a href="https://github.com/ezeek/smartly/wiki/Home" >Home</a> | *Instructions*  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
+|-|-|-|-|
