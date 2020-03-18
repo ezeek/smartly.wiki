@@ -1,6 +1,6 @@
 ## introducing smartly!
 
-> "Make it prettier, increase Hubitat sales, add Hubitat developers, fix all the things, make smartly unnecessary."
+> "Make it prettier and more 'marketable', hubitat sales increase, hubitat hires more developers that fix all the things, smartly ends up being unnecessary."
 
 I'm a huge fan of Hubitat, what it stands for and the concept of local automation.  Sadly, when compared to SmartThings, ActionTiles, etc the dashboard was lacking a modern feel. Sure, HE developers allowed Custom CSS so you can do anything you'd like with it, but along with a few basic shortcomings there was no consistent design and no consistent way to 'skin' the dashboard.
 
