@@ -114,5 +114,5 @@ Note: Through the use of color and icons, many times you'll be able to remove wo
 <br><br>
 
 ***
-### Next: <a href="https://github.com/ezeek/smartly-archive/wiki/Settings" >Settings</a>
+### Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>
 ***
