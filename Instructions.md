@@ -1,4 +1,4 @@
-**Tip:** Scroll down and take a look at the Example images before starting to get orientated.
+**Tip:** Scroll down and take a look at the <a href="#examples">Example images</a> before starting to get orientated.
 ***
 ### Next: <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a>
 ***
