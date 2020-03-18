@@ -12,20 +12,22 @@ _These skins use image and font assets that are hosted on a CloudFlare mirrored 
 
 
 ## Quickstart
+_'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanced' tab > 'Layout' tab_
 * Visit https://hubitat.ezeek.us/smartly
-* Copy and paste your HE Dashboard JSON into the green box
-* Click 'Update'
-* Click 'copy to clipboard' and paste back into your HE Dashboard.
+* Copy and paste your HE Dashboard 'Layout JSON' into the green box.
+* Click 'Update'.
+* Click 'copy to clipboard' and paste back into your HE Dashboard 'Layout JSON'.
 * 'Save JSON' and **refresh** (or when using HE app, back out and click back into your dashboard).
 
 ## Features
 * Title replacement/customization.
 * Add personalized/custom labels to image and video tiles.
 * Icon replacement _per tile_ and _per state_ with **5200+ modern material design icons** (now with search!) 
-* Intelligent device screen calibration (no more creating separate dashboards for each device!)
+* Responsive device screen calibration (no more creating separate dashboards for each device!)
 * Visually pleasing 'smartly base' skin and additional skins being actively developed.
-* All skins carefully designed to be compatible with 'half height' tiles (smarter use of space).
+* All skins carefully designed to allow for 'half height' tiles (smarter use of space).
 * HE dashboard UI facelift (with focus on useable mobile design).
+
 
 ## Screenshots
 
