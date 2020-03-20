@@ -1,6 +1,8 @@
 ***
 | *Home* | <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
 |-|-|-|-|
+
+Also see: <a href="#instructional-videos">Instructional Videos</a>
 ***
 
 ## Introducing smartly!
