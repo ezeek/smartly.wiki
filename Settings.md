@@ -36,10 +36,7 @@ If your device viewport (_different from screen resolution_) is over 375px wide,
 (_see_ **Example 2**) If your device isn't in our database, or you would like to build your own advanced CSS media query using smartly, you can temporarily add 'zoomy' calibration helper tile to do all the math and provide you with the CSS needed to get the job done.  _This should be used as a last resort, as we'd prefer to <a href="#report-a-calibration-issue-or-missing-calibration">report a missing calibration</a> so that we can quickly add it to the database and it can be used by all._
 
 ## Videos
-<br>
 <a href="https://hubitat.ezeek.us/smartly-wiki/ex_calibration.mp4"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_preview_calibrate.png" width=75%></a>
-
-
 
 ## Examples
 **Example 1** - The dashboard settings dialog.<br><br>
