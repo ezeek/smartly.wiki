@@ -38,13 +38,13 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 
 ## Screenshots
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/ex_stock-preupdate.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_stock-preupdate.png?1" width=45% align=left></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png"><img src="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" width=45% align=left></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/ex_stock-postupdate.png"><img src="https://hubitat.ezeek.us/smartly-wiki/ex_stock-postupdate.png?" width=45%></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png"><img src="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png" width=45%></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png"><img src="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png" width=45% align=left></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png"><img src="https://hubitat.ezeek.us/smartly-wiki/04_tile-editor.png?" width=45% align=left></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png" width=45%></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/05_settings.png"><img src="https://hubitat.ezeek.us/smartly-wiki/05_settings.png?" width=45%></a>
 
 ## Roadmap
 * [built, testing] Make your own skins!  Extensible and dead-simple skin creation. (_see_ **<a href="https://github.com/ezeek/smartly-skins">smartly-skins repo</a>**)
