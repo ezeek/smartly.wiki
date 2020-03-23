@@ -139,19 +139,21 @@ _This is where you'll select your device (if available) within 'Calibrate my Dev
 ***
 **Example 9** - Try a different skin! _Skin tile template colors are in active development._
 ***
-<a href="https://hubitat.ezeek.us/smartly-wiki/09_smartly.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_smartly.png?" width=40% align=left></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_smartly.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_smartly.png?" width=45% align=left></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/09_smart-dark.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_smart-dark.png?" width=40%></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_smartly-dark.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_smartly-dark.png?" width=45%></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png?" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_coastal.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_coastal.png?" width=45% align=left></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png?" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png?" width=45%></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png?" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_wander.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_wander.png?" width=45% align=left></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png?" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_studio.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_studio.png?" width=45%></a>
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_evergreen.png?" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_studio-dark.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_studio-dark.png?" width=45% align=left></a>
+
+<a href="https://hubitat.ezeek.us/smartly-wiki/09_nebula.png"><img src="https://hubitat.ezeek.us/smartly-wiki/09_nebula.png?" width=45%></a>
 <br><br>
 
 ***
