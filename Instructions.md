@@ -87,7 +87,7 @@ After getting things how you'd like them, run your JSON through smartly again to
 _At this point you can either just click 'copy to clipboard' or make changes, 'Update' again and then 'copy to clipboard'._
 ***
 
-<a href="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png"><img src="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update copy.png" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png"><img src="https://hubitat.ezeek.us/smartly-wiki/03_smartly-update.png" width=auto></a>
 
 <br><br>
 
