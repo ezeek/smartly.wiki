@@ -78,7 +78,7 @@ After getting things how you'd like them, run your JSON through smartly again to
 ***
 **Example 2** - Paste your 'Layout JSON' into smartly 'Your Layout JSON' box and click 'Update'.
 ***
-<a href="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" border=1><img src="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly copy.png" width=auto></a>
+<a href="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" border=1><img src="https://hubitat.ezeek.us/smartly-wiki/02_paste-to-smartly.png" width=auto></a>
 
 <br><br>
 
