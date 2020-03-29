@@ -55,6 +55,12 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 * Allow simple color and border changes per tile and per tile state.
 * Allow replacement of titles on 'thermostat', 'dashboard links' and others that are non-standard.
 
+* Allow replacement of titles on 'dashboard links' and others that are non-standard.
+
+## Changelog
+* v1.01 | 3-28-20 | <a href="https://github.com/ezeek/smartly/issues?q=is%3Aissue+is%3Aclosed">issues</a> #1, #38, #39, #40
+* v1.00 | 3-22-20 | initial release
+
 <br><br>
 ***
 | *Home* | <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
