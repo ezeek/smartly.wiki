@@ -58,6 +58,7 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 * Allow replacement of titles on 'dashboard links' and others that are non-standard.
 
 ## Changelog
+* v1.02 | 3-31-20 | <a href="https://github.com/ezeek/smartly/issues?q=is%3Aissue+is%3Aclosed">issues</a> #41, #42
 * v1.01 | 3-28-20 | <a href="https://github.com/ezeek/smartly/issues?q=is%3Aissue+is%3Aclosed">issues</a> #1, #38, #39, #40
 * v1.00 | 3-22-20 | initial release
 
