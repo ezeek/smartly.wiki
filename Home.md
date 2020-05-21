@@ -67,3 +67,11 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 | *Home* | <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
 |-|-|-|-|
 ***
+
+## https://paypal.me/spelcheck
+
+smartly is and will *always* be free, but the server that it runs on isn't.  we are running on a modest AWS EC2 instance behind CloudFlare [free], which totals up to roughly $100/year.
+
+we graciously accept donations, and they will be put towards covering the cost of the server, but also coffee for 'ludicrous' speed enhancements, bug fixes and support. 
+
+![](https://media.giphy.com/media/TCDHJPxeWgTsY/giphy.gif)
