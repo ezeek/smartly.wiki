@@ -58,8 +58,7 @@ _'Layout JSON' is within your HE Dashboard > 'settings' gear top-right > 'Advanc
 * Allow replacement of titles on 'dashboard links' and others that are non-standard.
 
 ## Changelog
-see [The project thread on Hubitat Community](https://community.hubitat.com/t/release-smartly-v1-06-custom-icons-thermostat-re-design-custom-dashboard-link-labels-and-icons/36681/2?u=spelcheck)
-
+see [The project thread on Hubitat Community](https://community.oh-lalabs.com/t/archive-smartly-sub-2-0/65/3)
 <br><br>
 ***
 | *Home* | <a href="https://github.com/ezeek/smartly/wiki/Instructions" >Instructions</a>  | <a href="https://github.com/ezeek/smartly/wiki/Settings" >Settings</a> | <a href="https://github.com/ezeek/smartly/wiki/Zoomy-(advanced)" >Zoomy (advanced)</a>     |
